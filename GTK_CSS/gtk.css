@@ -1,0 +1,73 @@
+/* Базовая геометрия (работает для обеих тем) */
+windowcontrols button {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0 2px;
+  min-width: 26px;
+  min-height: 26px;
+}
+
+windowcontrols button > image {
+  min-width: 26px;
+  min-height: 26px;
+  padding: 0;
+  margin: 0;
+  border-radius: 9999px;
+  box-shadow: none;
+  -gtk-icon-size: 14px;
+  transition: background-color 150ms ease;
+}
+
+/* === СВЕТЛАЯ ТЕМА === */
+windowcontrols button.minimize > image {
+  background-color: rgba(223, 142, 29, 0.16);
+  color: #df8e1d;
+}
+windowcontrols button.minimize:hover > image {
+  background-color: rgba(223, 142, 29, 0.28);
+}
+
+windowcontrols button.maximize > image {
+  background-color: rgba(64, 160, 43, 0.16);
+  color: #40a02b;
+}
+windowcontrols button.maximize:hover > image {
+  background-color: rgba(64, 160, 43, 0.28);
+}
+
+windowcontrols button.close > image {
+  background-color: rgba(210, 15, 57, 0.16);
+  color: #d20f39;
+}
+windowcontrols button.close:hover > image {
+  background-color: rgba(210, 15, 57, 0.28);
+}
+
+/* === ТЁМНАЯ ТЕМА (автоматически при переключении) === */
+@media (prefers-color-scheme: dark) {
+  windowcontrols button.minimize > image {
+    background-color: rgba(249, 226, 175, 0.14);
+    color: #f9e2af;
+  }
+  windowcontrols button.minimize:hover > image {
+    background-color: rgba(249, 226, 175, 0.26);
+  }
+
+  windowcontrols button.maximize > image {
+    background-color: rgba(166, 227, 161, 0.14);
+    color: #a6e3a1;
+  }
+  windowcontrols button.maximize:hover > image {
+    background-color: rgba(166, 227, 161, 0.26);
+  }
+
+  windowcontrols button.close > image {
+    background-color: rgba(243, 139, 168, 0.16);
+    color: #f38ba8;
+  }
+  windowcontrols button.close:hover > image {
+    background-color: rgba(243, 139, 168, 0.28);
+  }
+}
+
